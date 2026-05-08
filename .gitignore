@@ -220,5 +220,5 @@ __marimo__/
 venv
 *.DS_Store
 __pycache__
-.gitignore
+*.gitignore
 .dockerignore
